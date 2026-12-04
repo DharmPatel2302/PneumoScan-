@@ -1,5 +1,19 @@
 ﻿# PneumoScan — AI-Powered Chest X-Ray Disease Detection with Explainability
 
+<p align="center">
+  <a href="https://pneumo-scan-ashy.vercel.app" target="_blank">
+    <img src="https://img.shields.io/badge/🌐 Live Demo-pneumo--scan--ashy.vercel.app-blue?style=for-the-badge" alt="Live Demo">
+  </a>
+  &nbsp;
+  <a href="https://pneumoscan-backend-wmfq.onrender.com/docs" target="_blank">
+    <img src="https://img.shields.io/badge/⚡ API Docs-onrender.com/docs-green?style=for-the-badge" alt="API Docs">
+  </a>
+  &nbsp;
+  <a href="https://github.com/DharmPatel2302/PneumoScan-" target="_blank">
+    <img src="https://img.shields.io/badge/GitHub-PneumoScan-black?style=for-the-badge&logo=github" alt="GitHub">
+  </a>
+</p>
+
 PneumoScan is a full-stack AI radiology assistant that detects **11 thoracic conditions** from chest X-rays using a **DenseNet121** deep learning model, explains every prediction with **Grad-CAM** visual heatmaps, and provides an **AI chat assistant (PneumoBot)** powered by Groq LLM for follow-up medical queries — plus a **Medical Visual Question Answering (MedVQA)** module fine-tuned with LoRA on LLaVA-Med.
 
 It combines **PyTorch**, **FastAPI**, **Groq LLM**, **LLaVA-Med + LoRA**, and a **Next.js 14** frontend to deliver transparent, interpretable chest X-ray analysis with clinical-grade PDF reporting.
@@ -191,7 +205,7 @@ Input X-ray → DenseNet121 → Forward pass → Predictions
 
 ---
 
-## 👁️ Medical Visual Question Answering (MedVQA)
+## Medical Visual Question Answering (MedVQA)
 
 For true image-grounded questions (e.g. *"Is there pneumothorax in this X-ray?"*), PneumoScan includes an optional MedVQA module that goes beyond text-only LLM responses.
 
