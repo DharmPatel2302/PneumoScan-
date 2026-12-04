@@ -74,6 +74,9 @@ def load_model(model_path: str, device):
         model_state_dict, disease_cols, num_classes, ...
     State-dict keys are prefixed with 'densenet.' which matches
     ChestXRayModel.densenet.*
+
+    On CPU-only environments (e.g. Render free tier), the model is kept
+    in float32 for Grad-CAM compatibility — float16 is only used on CUDA.
     """
 
     model = ChestXRayModel(num_classes=NUM_CLASSES)
@@ -111,6 +114,12 @@ def load_model(model_path: str, device):
             module.inplace = False
 
     model = model.to(device)
+
+    # Use float16 on CUDA to save VRAM.
+    # On CPU keep float32 — CPU float16 is slow and Grad-CAM needs float32.
+    if device.type == "cuda":
+        model = model.half()
+
     model.eval()
 
     return model
