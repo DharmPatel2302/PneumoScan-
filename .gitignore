@@ -46,6 +46,10 @@ logs/
 # ── Personal / interview prep docs ──
 RMS_FINAL_PROJECT_ALL_README/
 
+# ── HF Spaces attempt (abandoned — Docker was paid) ──
+Dockerfile
+README_HF.md
+
 # ── Debug / one-off utility scripts ──
 check_model.py
 check_vqarad.py

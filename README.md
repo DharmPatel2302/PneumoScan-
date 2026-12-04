@@ -2,17 +2,19 @@
 
 <p align="center">
   <a href="https://pneumo-scan-ashy.vercel.app" target="_blank">
-    <img src="https://img.shields.io/badge/🌐 Live Demo-pneumo--scan--ashy.vercel.app-blue?style=for-the-badge" alt="Live Demo">
+    <img src="https://img.shields.io/badge/🌐%20Live%20Demo-pneumo--scan--ashy.vercel.app-blue?style=for-the-badge" alt="Live Demo">
   </a>
   &nbsp;
   <a href="https://pneumoscan-backend-wmfq.onrender.com/docs" target="_blank">
-    <img src="https://img.shields.io/badge/⚡ API Docs-onrender.com/docs-green?style=for-the-badge" alt="API Docs">
+    <img src="https://img.shields.io/badge/⚡%20API%20Docs-onrender.com%2Fdocs-green?style=for-the-badge" alt="API Docs">
   </a>
   &nbsp;
   <a href="https://github.com/DharmPatel2302/PneumoScan-" target="_blank">
     <img src="https://img.shields.io/badge/GitHub-PneumoScan-black?style=for-the-badge&logo=github" alt="GitHub">
   </a>
 </p>
+
+> 🌐 **Live:** https://pneumo-scan-ashy.vercel.app
 
 PneumoScan is a full-stack AI radiology assistant that detects **11 thoracic conditions** from chest X-rays using a **DenseNet121** deep learning model, explains every prediction with **Grad-CAM** visual heatmaps, and provides an **AI chat assistant (PneumoBot)** powered by Groq LLM for follow-up medical queries — plus a **Medical Visual Question Answering (MedVQA)** module fine-tuned with LoRA on LLaVA-Med.
 
