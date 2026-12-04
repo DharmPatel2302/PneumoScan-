@@ -24,7 +24,7 @@ COPY model/ ./model/
 # Download model weights at build time from Hugging Face Hub
 # Replace YOUR_HF_USERNAME with your actual HF username after uploading
 RUN mkdir -p model && \
-    wget -q "https://huggingface.co/DharmPatel2302/PneumoScan-DenseNet121/resolve/main/final_model.pt" \
+    wget -q "https://huggingface.co/dharmh06/PneumoScan-DenseNet121/resolve/main/final_model.pt" \
     -O model/final_model.pt
 
 # Expose port 7860 (required by HF Spaces)
