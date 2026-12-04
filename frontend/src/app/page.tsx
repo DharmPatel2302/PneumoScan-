@@ -8,7 +8,7 @@ import LoadingModal from "@/components/LoadingModal";
 import ResultsSection from "@/components/ResultsSection";
 import { useChatContext } from "@/context/ChatContext";
 
-const API_URL = process.env.NEXT_PUBLIC_API_URL ?? "http://localhost:8000";
+const API_URL = (process.env.NEXT_PUBLIC_API_URL ?? "http://localhost:8000").replace(/\/$/, "");
 
 // Kept as a named export so ResultsSection can still import the type
 export interface ChatMessage {

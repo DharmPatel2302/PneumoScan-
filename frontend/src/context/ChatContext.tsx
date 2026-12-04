@@ -88,7 +88,7 @@ function generateId() {
   return Math.random().toString(36).slice(2, 9);
 }
 
-const API_URL = process.env.NEXT_PUBLIC_API_URL ?? "http://localhost:8000";
+const API_URL = (process.env.NEXT_PUBLIC_API_URL ?? "http://localhost:8000").replace(/\/$/, "");
 
 function buildWelcome(ctx: PredictionContext | null): Message {
   if (ctx) {
